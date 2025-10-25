@@ -1,0 +1,26 @@
+{
+  "lead_id": "RDC-1234567890",
+  "lead_contact": {
+    "name": "Jamie Rivera",
+    "email": "jamie.rivera@example.com",
+    "phone": "+1-555-0123"
+  },
+  "lead_source": "Realtor.com",
+  "lead_details": {
+    "message": "Interested in touring the property this weekend.",
+    "pre_approved": true
+  },
+  "property": {
+    "mls_number": "PAPH123456",
+    "address": "123 Market St",
+    "city": "Philadelphia",
+    "state": "PA",
+    "postal_code": "19106",
+    "price": 529000,
+    "property_type": "Condo"
+  },
+  "metadata": {
+    "received_at": "2024-06-29T18:23:11.000Z",
+    "agent_id": "AGENT-42"
+  }
+}
